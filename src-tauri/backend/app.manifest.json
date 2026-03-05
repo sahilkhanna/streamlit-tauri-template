@@ -1,0 +1,4 @@
+{
+  "app_name": "Streamlit Desktop App",
+  "entrypoint": "backend/app.py"
+}

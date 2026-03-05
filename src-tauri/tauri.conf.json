@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Streamlit Desktop",
+  "version": "0.1.0",
+  "identifier": "com.example.streamlit",
+
+  "app": {
+    "windows": [
+      {
+        "title": "Streamlit Desktop",
+        "width": 1200,
+        "height": 800
+      }
+    ]
+  },
+
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "resources": [
+      "backend",
+      "python-runtime"
+    ]
+  }
+}

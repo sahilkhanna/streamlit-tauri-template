@@ -1,0 +1,10 @@
+[project]
+name = "streamlit-tauri-app"
+version = "0.1.0"
+description = "Streamlit desktop app"
+
+dependencies = [
+    "streamlit",
+]
+
+requires-python = ">=3.10"

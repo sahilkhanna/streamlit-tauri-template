@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+src-tauri/gen/*
+src-tauri/python-runtime/*
+.DS_Store
+src-tauri/.DS_Store

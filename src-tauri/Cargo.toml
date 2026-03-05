@@ -1,0 +1,12 @@
+[package]
+name = "streamlit-tauri-app"
+version = "0.1.0"
+description = "Streamlit Desktop App"
+authors = ["Your Name"]
+edition = "2021"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
